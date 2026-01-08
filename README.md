@@ -3,9 +3,9 @@
 Este repositorio contiene un **libro educativo** creado como ejercicio práctico para aprender el uso de **Git y GitHub**, incluyendo el manejo de ramas, organización de contenidos y control de versiones.
 
 El proyecto está dividido en dos ramas principales:
-- **textos**: contiene el contenido escrito del libro.
-- **imagenes**: contiene los recursos gráficos utilizados.
-
+- **escrituras**: contiene el contenido escrito del libro.
+- **images**: contiene imagenes y otras cosillas.
+- **apocrifos**: Lo que el Vaticano no quiere que sepas.
 ---
 
 ## 📂 Estructura del Repositorio
