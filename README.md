@@ -52,3 +52,5 @@ Este proyecto tiene como finalidad:
 - Documentar proyectos usando archivos `README.md`.
 
 Este repositorio no representa un libro final, sino un **ejercicio de aprendizaje**.
+
+## Modifico archivo README para realizar mi primer pull.
